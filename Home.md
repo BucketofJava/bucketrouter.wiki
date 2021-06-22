@@ -10,7 +10,8 @@
 ```const routeObj={
 "": (() => <YourMainPage />),
 "*": (() => <Your404Page />)
-}```
+}
+```
 6. In your App function/component add a RoutableApp component.
 function App() {
   return (
