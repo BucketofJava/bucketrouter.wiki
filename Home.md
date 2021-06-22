@@ -7,10 +7,10 @@
 4. Import into your App.js(x) or whatever your main file is:
 `import RoutableApp from './bucketrouter/RoutableApp';`
 5. Create a basic route object
-``const routeObj={``
-``"": (() => <YourMainPage />),``
-``"*": (() => <Your404Page />)``
-``}``
+``const routeObj={
+"": (() => <YourMainPage />),
+"*": (() => <Your404Page />)
+}``
 6. In your App function/component add a RoutableApp component.
 function App() {
   return (
